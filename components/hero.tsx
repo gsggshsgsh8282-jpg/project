@@ -11,12 +11,13 @@ export function Hero() {
       aria-labelledby="main-dhikr-text"
       className="relative isolate flex min-h-svh flex-col overflow-hidden bg-primary text-primary-foreground"
     >
-      <div
-        aria-hidden="true"
-        className="pattern-girih absolute inset-0 -z-10 opacity-60 [mask-image:radial-gradient(ellipse_at_center,transparent_25%,black_75%)]"
-      />
+      <div aria-hidden="true" className="pattern-girih hero-pattern-mask absolute inset-0 -z-10 opacity-25" />
       <div aria-hidden="true" className="absolute top-1/2 left-1/2 -z-10 -translate-x-1/2 -translate-y-1/2">
-        <EightPointStar className="animate-slow-turn size-[34rem] text-gold-soft/10 sm:size-[46rem]" />
+        <EightPointStar
+          strokeWidth={0.35}
+          withCenter={false}
+          className="animate-slow-turn size-[36rem] text-gold-soft/40 sm:size-[48rem]"
+        />
       </div>
 
       <header className="mx-auto flex w-full max-w-5xl items-center justify-between px-5 py-5 sm:px-8">

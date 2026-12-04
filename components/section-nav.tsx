@@ -52,7 +52,7 @@ export function SectionNav({ sections }: SectionNavProps) {
           <span className="sr-only sm:hidden">العودة إلى الذكر الرئيسي</span>
         </a>
         <span aria-hidden="true" className="h-5 w-px shrink-0 bg-border" />
-        <div ref={scrollerRef} className="no-scrollbar flex flex-1 gap-1 overflow-x-auto py-3">
+        <div ref={scrollerRef} className="no-scrollbar flex flex-1 gap-1 overflow-x-auto py-3 [mask-image:linear-gradient(to_left,transparent,black_2.5rem)]">
           {sections.map((section) => {
             const isActive = section.id === activeId
             return (

@@ -95,6 +95,11 @@
   background-position: center;
 }
 
+@utility hero-pattern-mask {
+  -webkit-mask-image: radial-gradient(ellipse at center, transparent 30%, black 80%);
+  mask-image: radial-gradient(ellipse at center, transparent 30%, black 80%);
+}
+
 @utility no-scrollbar {
   scrollbar-width: none;
   &::-webkit-scrollbar {
